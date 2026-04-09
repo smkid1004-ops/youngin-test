@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+supabase
+openai
+anthropic
+google-generativeai
+pypdf
+langchain-text-splitters
